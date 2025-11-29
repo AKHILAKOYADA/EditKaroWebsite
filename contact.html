@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contact — EditKaro.in</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">EditKaro.in</a>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container contact-page">
+        <h1>Contact Us</h1>
+        <p style="text-align:center;margin-bottom:20px;">
+            Send your project details and we’ll reply to you by email.
+        </p>
+
+        <!-- Connected to Formspree -->
+        <form id="contactForm" action="https://formspree.io/f/xrbwdkgp" method="POST">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required>
+
+            <label for="emailC">Email</label>
+            <input id="emailC" name="email" type="email" required>
+
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <!-- Email subject line -->
+            <input type="hidden" name="_subject" value="New contact from EditKaro.in">
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </main>
+</body>
+
+</html>

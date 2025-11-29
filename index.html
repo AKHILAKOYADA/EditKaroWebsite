@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>EditKaro.in — Social Media Marketing & Video Editing</title>
+    <meta name="description"
+        content="EditKaro.in — Video editing, SMM, and content creation for brands, creators, and startups.">
+    <meta name="keywords" content="video editing, social media marketing, ads, color grading, short form video">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="images/favicon.png">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand">EditKaro.in</a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button id="menu-toggle" aria-expanded="false" class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container hero-inner">
+                <h1>We edit. You grow.</h1>
+                <p>Short-form videos, long-form edits, color grading, ads, and full social media strategy for creators
+                    and brands.</p>
+                <div class="hero-cta">
+                    <a class="btn" href="portfolio.html">See Portfolio</a>
+                    <a class="btn ghost" href="contact.html">Get a Quote</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="features container">
+            <article>
+                <h3>Short Form</h3>
+                <p>Optimized vertical edits for Reels, Shorts and TikTok.</p>
+            </article>
+            <article>
+                <h3>Ads & Ecommerce</h3>
+                <p>Performance-ready creative for product pages and paid campaigns.</p>
+            </article>
+            <article>
+                <h3>Color Grading</h3>
+                <p>Cinematic looks and consistent color across all your content.</p>
+            </article>
+        </section>
+
+        <!-- EMAIL COLLECTOR -->
+        <section class="email-collector container">
+            <h2>Join our newsletter — tips, case studies & offers</h2>
+            <form id="emailForm">
+                <label for="email">Email address</label>
+                <div class="input-row">
+                    <input id="email" name="email" type="email" placeholder="you@domain.com" required>
+                    <button type="submit" class="btn">Subscribe</button>
+                </div>
+                <p class="hint">We store your email safely — you can unsubscribe anytime.</p>
+            </form>
+            <p id="emailMsg" class="form-msg" aria-live="polite"></p>
+        </section>
+
+        <!-- CLIENTS -->
+        <section class="clients container">
+            <h2>Recent work</h2>
+            <div class="client-grid">
+                <div class="client-card"><img src="images/client1.jpg" alt="Client 1"></div>
+                <div class="client-card"><img src="images/client2.jpg" alt="Client 2"></div>
+                <div class="client-card"><img src="images/client3.jpg" alt="Client 3"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> EditKaro.in — All rights reserved.</p>
+            <nav class="footer-nav">
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        // update footer year
+        document.addEventListener('DOMContentLoaded', function () {
+            var y = document.getElementById('year');
+            if (y) y.textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+
+</html>
